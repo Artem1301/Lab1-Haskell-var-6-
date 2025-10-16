@@ -1,0 +1,58 @@
+# Haskell build artifacts
+dist/
+dist-newstyle/
+.stack-work/
+*.hi
+*.o
+*.so
+*.dylib
+*.dll
+*.exe
+
+# Cabal
+cabal.project.local
+cabal.project.local~
+.ghc.environment.*
+*.cabal.swp
+
+# Stack
+.stack-work/
+stack.yaml.lock
+
+# GHC
+.ghc/
+*.ghc.*
+
+# IDE/Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.code-workspace
+
+# Environment variables
+.env
+.env.local
+
+# Compiled binaries
+start
+start.exe
+
+# Temporary files
+*.log
+*.tmp
+*.bak
+
+# OS files
+Thumbs.db
+.directory
+Desktop.ini
+
+# Test coverage
+.hpc/
+*.tix
+
+# Documentation
+.haddock/
